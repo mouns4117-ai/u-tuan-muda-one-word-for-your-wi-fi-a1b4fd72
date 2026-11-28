@@ -12,7 +12,7 @@ One word for my Wi-Fi: **flaky**. It drops out whenever it feels like it — mid
 MAKEFUN_OUTPUT_DIR=out node main.ts
 ```
 
-`main.ts` writes the word to `$MAKEFUN_OUTPUT_DIR/entry.txt` (default `/output`). The gate is 1–20 UTF-8 characters, not only whitespace; "flaky" is 6.
+`main.ts` writes the word to `$MAKEFUN_OUTPUT_DIR/entry.txt` (default `/output`). The gate is 1–20 UTF-8 characters, not only whitespace; "flaky" is 5.
 
 ---
 
